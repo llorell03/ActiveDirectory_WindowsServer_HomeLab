@@ -4,6 +4,8 @@ This repository will display my documentation steps and learning process while b
 
 Main Objective: To understand the basics and architecture of Active Directory and Learn about Active Directory components, management tools, and best practices.
 
+Resource Used: Microsoft Learn: Active Directory Domain Services
+
 ## What is Active Directory?
 * It is a directory service created my Microsoft in 2000 for Windows Networks.
 * It acts as a central database and a security gatekeeper for Windows Networks.
