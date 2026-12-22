@@ -25,4 +25,4 @@ Main Objective: To understand the basics and architecture of Active Directory an
 
 ## Who am I?
 My name is Lorelei!! I am hoping to continue building my IT toolkit by self-studying Active Directory!
-Here is my LinkedIn profile 👉🏼 [Lorelei Torres](www.linkedin.com/in/loreleitorres) 
+Here is my LinkedIn profile 👉🏼 www.linkedin.com/in/loreleitorres 
