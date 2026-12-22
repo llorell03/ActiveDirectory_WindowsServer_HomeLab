@@ -10,6 +10,17 @@ Main Objective: To understand the basics and architecture of Active Directory an
 * It stores information about users, computers, groups, and devices (like a printer, or other devices) in one place.
 * Handles Authentication ("Who are you?") & authorization ("What can you access?"). Basically, just verifies the users credentials and grants access to resources or information. 
 
+## My Repository
+
+* [Documentation & Learnings](./Documentation and Learnings/)
+* Extra Notes
+
+## 🖥️ Lab Environment & Virtual Machines
+
+| Role / Hostname | Operating System | Hypervisor | Specs (CPU / RAM) | Network Adapter |
+| :--- | :--- | :--- | :--- | :--- |
+| **Domain Controller** (`ADServer01`) | Windows Server 2025 (64-Bit) | Oracle VirtualBox | 2 vCPU / 4 GB | NAT |
+
 
 
 ## Who am I?
