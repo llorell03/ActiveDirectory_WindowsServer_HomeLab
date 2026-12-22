@@ -22,7 +22,7 @@ Microsoft Learn: Active Directory Domain Services
 
 | Role / Hostname | Operating System | Hypervisor | Specs (CPU / RAM) | Network Adapter |
 | :--- | :--- | :--- | :--- | :--- |
-| **Domain Controller** (`ADServer01`) | Windows Server 2025 (64-Bit) | Oracle VirtualBox | 2 vCPU / 4 GB | NAT |
+| **Domain Controller** (`FileServer01`) | Windows Server 2025 (64-Bit) | Oracle VirtualBox | 2 vCPU / 4 GB | NAT |
 
 
 
