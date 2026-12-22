@@ -9,4 +9,4 @@ This repository will display my documentation steps and learning process while b
 
 
 ## Who am I?
-My name is Lorelei!! Here is my LinkedIn profile 👉🏼 [Lorelei Torres](www.linkedin.com/in/loreleitorres) Feel free to connect!!
+My name is Lorelei!! Here is my LinkedIn profile 👉🏼 [Lorelei Torres](www.linkedin.com/in/loreleitorres). Feel free to connect!!
