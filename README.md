@@ -1,6 +1,9 @@
 # HomeLab: Active Directory Windows Server
 ## Overview
-This repository will display my documentation steps and learning process while building an Active Directory Windows Server HomeLab.
+This repository will display my documentation steps and learning process while building an Active Directory Windows Server HomeLab. 
+
+Main Objective: To understand the basics and architecture of Active Directory and Learn about Active Directory components, management tools, and best practices.
+
 ## What is Active Directory?
 * It is a directory service created my Microsoft in 2000 for Windows Networks.
 * It acts as a central database and a security gatekeeper for Windows Networks.
@@ -8,5 +11,7 @@ This repository will display my documentation steps and learning process while b
 * Handles Authentication ("Who are you?") & authorization ("What can you access?"). Basically, just verifies the users credentials and grants access to resources or information. 
 
 
+
 ## Who am I?
-My name is Lorelei!! Here is my LinkedIn profile 👉🏼 [Lorelei Torres](www.linkedin.com/in/loreleitorres). Feel free to connect!!
+My name is Lorelei!! I am hoping to continue building my IT toolkit by self-studying Active Directory!
+Here is my LinkedIn profile 👉🏼 [Lorelei Torres](www.linkedin.com/in/loreleitorres) 
