@@ -12,7 +12,7 @@ Main Objective: To understand the basics and architecture of Active Directory an
 
 ## My Repository
 
-* [Documentation & Learnings](./Documentation%20and%20Learnings/)
+* [Documentation & Learnings](./Documentation%20and%20Learnings.me/)
 * Extra Notes
 
 ## 🖥️ Lab Environment & Virtual Machines
